@@ -2,6 +2,8 @@
 
 Everything here is made up EXCEPT the ZIP codes, neighborhood names and their
 approximate centre points, which are real places (coordinates are rough).
+Museums are coded by type and area so synthetic figures are not read as
+facts about any real institution.
 Family counts, visits and guard briefings are synthetic. Built-in patterns:
   - visit rates fall with distance from the museum and are lower in ZIPs with
     higher (synthetic) access barriers
@@ -42,7 +44,8 @@ Z = [
 zips = pd.DataFrame(Z, columns=["city","zip","neighborhood","lat","lon","barrier"])
 zips["families_with_children"] = (rng.uniform(2500, 9000, len(zips)) * (1 + .6 * zips.barrier)).round(-1).astype(int)
 
-MUSEUMS = {"Chicago": [("Field Museum",41.866,-87.617),("Art Institute of Chicago",41.880,-87.624),("Museum of Science and Industry",41.791,-87.583)]}
+# Museums are coded: type of museum and area only. Positions are approximate.
+MUSEUMS = {"Chicago": [("Museum A (natural history, Museum Campus)",41.866,-87.617),("Museum B (art, the Loop)",41.880,-87.624),("Museum C (science, Hyde Park)",41.791,-87.583)]}
 TITLES = ["Rivers and the City","Light Studies","Hidden Workshops","Ancient Oceans","Home Made","Signal and Noise",
           "Neighborhood Portraits","Built to Last","Small Wonders","The Long Table","Field Notes","Open Studio"]
 

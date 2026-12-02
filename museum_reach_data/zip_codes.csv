@@ -1,0 +1,35 @@
+city,zip,neighborhood,lat,lon,families_with_children
+Chicago,60601,Loop,41.886,-87.622,7290
+Chicago,60611,Streeterville,41.895,-87.62,7000
+Chicago,60610,Near North,41.904,-87.634,3130
+Chicago,60614,Lincoln Park,41.922,-87.652,7280
+Chicago,60657,Lakeview,41.94,-87.652,4850
+Chicago,60640,Uptown,41.972,-87.662,6570
+Chicago,60626,Rogers Park,42.009,-87.669,11000
+Chicago,60625,Lincoln Square,41.971,-87.703,3360
+Chicago,60618,Avondale,41.947,-87.703,4360
+Chicago,60647,Logan Square,41.921,-87.701,3680
+Chicago,60622,Wicker Park,41.902,-87.683,8500
+Chicago,60639,Belmont Cragin,41.921,-87.756,9790
+Chicago,60634,Portage Park,41.946,-87.806,5070
+Chicago,60651,Humboldt Park,41.902,-87.741,4740
+Chicago,60644,Austin,41.881,-87.757,10720
+Chicago,60624,Garfield Park,41.88,-87.722,5670
+Chicago,60612,Near West Side,41.88,-87.688,5380
+Chicago,60623,Little Village,41.849,-87.717,10280
+Chicago,60608,Pilsen,41.849,-87.669,3800
+Chicago,60616,Chinatown,41.845,-87.625,5460
+Chicago,60609,Back of the Yards,41.812,-87.653,8400
+Chicago,60632,Brighton Park,41.81,-87.712,9370
+Chicago,60629,Chicago Lawn,41.775,-87.711,7390
+Chicago,60636,West Englewood,41.776,-87.669,13790
+Chicago,60621,Englewood,41.776,-87.639,11540
+Chicago,60653,Bronzeville,41.82,-87.612,3290
+Chicago,60615,Hyde Park,41.802,-87.602,5200
+Chicago,60637,Woodlawn,41.781,-87.604,3580
+Chicago,60649,South Shore,41.763,-87.57,11320
+Chicago,60619,Chatham,41.744,-87.605,4380
+Chicago,60620,Auburn Gresham,41.741,-87.654,7200
+Chicago,60617,South Chicago,41.725,-87.556,11340
+Chicago,60628,Roseland,41.693,-87.624,7540
+Chicago,60643,Beverly,41.7,-87.663,3150

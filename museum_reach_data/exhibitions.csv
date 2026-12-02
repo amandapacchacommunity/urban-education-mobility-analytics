@@ -1,0 +1,13 @@
+exhibition_id,city,museum,title,opens,closes,guards_on_roster
+EX01,Chicago,Field Museum,Small Wonders,2024-01-15,2024-05-27,41
+EX02,Chicago,Art Institute of Chicago,Home Made,2024-03-13,2024-07-17,34
+EX03,Chicago,Museum of Science and Industry,Ancient Oceans,2024-05-10,2024-07-19,38
+EX04,Chicago,Field Museum,Open Studio,2024-07-07,2024-10-20,33
+EX05,Chicago,Art Institute of Chicago,Neighborhood Portraits,2024-09-03,2024-12-10,37
+EX06,Chicago,Museum of Science and Industry,Built to Last,2024-10-31,2025-02-06,41
+EX07,Chicago,Field Museum,Light Studies,2024-12-28,2025-05-10,28
+EX08,Chicago,Art Institute of Chicago,Signal and Noise,2025-02-24,2025-06-30,40
+EX09,Chicago,Museum of Science and Industry,Field Notes,2025-04-23,2025-08-06,44
+EX10,Chicago,Field Museum,The Long Table,2025-06-20,2025-09-05,30
+EX11,Chicago,Art Institute of Chicago,Rivers and the City,2025-08-17,2025-10-26,45
+EX12,Chicago,Museum of Science and Industry,Hidden Workshops,2025-10-15,2026-02-25,40

@@ -1,5 +1,7 @@
 # Museum Reach by ZIP Code: Chicago
 
+<a href="https://amandapacchacommunity.github.io/resume2026/portfolio.html"><img src="assets/amanda-paccha-mark.svg" alt="Amanda Paccha logo" width="24" height="24" align="absmiddle"></a> by [Amanda Paccha](https://amandapacchacommunity.github.io/resume2026/portfolio.html). See more of my work in the [portfolio](https://amandapacchacommunity.github.io/resume2026/portfolio.html).
+
 Which neighborhoods do museums actually reach, and which do they miss? This dashboard maps where family visitors to three Chicago museums come from, by ZIP code. It focuses on families who live in the city, not tourists, and tests one idea for closing the gap: briefing the contracted security guards on each new exhibition, so the staff visitors meet most often can help them find their way and get more out of what they see. It ends with outreach routes a community coordinator could follow through real Chicago public schools in the least-reached neighborhoods.
 
 **Live dashboard:** https://amandapacchacommunity.github.io/urban-education-mobility-analytics/dashboard/
